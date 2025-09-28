@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Switcher</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1>Color Switcher Project</h1>
+    <h4>Click button to change background color</h4>
+    <div id="container">
+        <button class="button" id="red">red</button>
+        <button class="button" id="yellow">yellow</button>
+        <button class="button" id="green">green</button>
+        <button class="button" id="gray">gray</button>
+
+    </div>
+
+    <script>
+       const container=document.getElementById("container")
+       const redButton = document.getElementById("red")
+       const yellowButton = document.getElementById("yellow")
+       const greenButton = document.getElementById("green")
+       const grayButton = document.getElementById("gray")
+
+       const red =()=>{
+        container.style.backgroundColor = "red";
+       }
+       redButton.addEventListener("click",()=>{
+        red();
+       })
+
+       const yellow =()=>{
+        container.style.backgroundColor = "yellow";
+       }
+
+       yellowButton.addEventListener("click", ()=>{
+        yellow();
+       })
+
+       const green =()=>{
+        container.style.backgroundColor = "green";
+       }
+
+       greenButton.addEventListener("click", ()=>{
+        green();
+       })
+
+       const gray =()=>{
+        container.style.backgroundColor = "gray";
+       }
+
+       grayButton.addEventListener("click", ()=>{
+        gray();
+       })
+    
+    </script>
+    
+</body>
+</html>
